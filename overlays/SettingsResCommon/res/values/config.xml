@@ -37,4 +37,7 @@
         <item>2</item>
         <item>3</item>
     </integer-array>
+
+    <!-- The radius of the enrollment progress bar -->
+    <integer name="config_udfpsEnrollProgressBar">160</integer>
 </resources>
