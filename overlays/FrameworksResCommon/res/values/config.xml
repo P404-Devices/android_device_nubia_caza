@@ -599,4 +599,8 @@
         <item>2</item>
         <item>3</item>
     </integer-array>
+
+    <!-- Status bar height, as on stock firmware -->
+    <dimen name="status_bar_height_default">38.5dp</dimen>
+    <dimen name="status_bar_height_portrait">38.5dp</dimen>
 </resources>
