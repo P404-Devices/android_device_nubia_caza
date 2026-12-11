@@ -4,15 +4,15 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Inherit from the Neoteric configuration.
-$(call inherit-product, vendor/neoteric/target/product/neoteric-target.mk)
+# Inherit from the 404 configuration.
+$(call inherit-product, vendor/404/config/common.mk)
 
 # Inherit from aurora device.
 $(call inherit-product, device/nubia/caza/pineapple.mk)
 
 # Device identifier
 PRODUCT_DEVICE := caza
-PRODUCT_NAME := caza
+PRODUCT_NAME := p404_caza
 PRODUCT_BRAND := nubia
 PRODUCT_MODEL := NX721J
 PRODUCT_MANUFACTURER := nubia

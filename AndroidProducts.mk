@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/caza.mk
+    $(LOCAL_DIR)/p404_caza.mk
